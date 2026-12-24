@@ -1,0 +1,40 @@
+scripts/runs/run_lf.py
+  h_d07ff4ee1f3140 66-70
+scripts/runs/run_swift.py
+  h_d07ff4ee1f3140 40
+src/torchturbo/adapters/llamafactory_v0/patches.py
+  h_d07ff4ee1f3140 146,210
+src/torchturbo/adapters/msswift/__init__.py
+  h_d07ff4ee1f3140 42
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 34-35,38-39,86
+src/torchturbo/adapters/msswift/utils.py
+  h_d07ff4ee1f3140 81-84,86-87
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 184,186
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 31-32,166-169,225
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 359-362
+tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 179,190,192-193,236-238,258
+tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 31-32,35,39-41
+tests/engine/test_core.py
+  h_d07ff4ee1f3140 256-269
+tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 71,73-77,79-80
+tests/models/test_qwen4_moe.py
+  h_d07ff4ee1f3140 130,132,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "9f87a5ebb10ddad7ffca110af1a08a91b41ae703",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
