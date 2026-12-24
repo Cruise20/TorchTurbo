@@ -1,0 +1,18 @@
+src/torchturbo/ops/providers/npu/gated_activation.py
+  h_d07ff4ee1f3140 1-59
+src/torchturbo/ops/providers/npu/_kernels/triton_gated_activation.py
+  h_d07ff4ee1f3140 1-220
+tests/unit_tests/ops/npu/test_triton_gated_activation.py
+  h_d07ff4ee1f3140 1-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f48784b1bbe8b5f25604497d2a3484185a3b73b9",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
