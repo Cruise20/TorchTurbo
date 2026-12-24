@@ -1,0 +1,24 @@
+src/torchturbo/adapters/llamafactory_v0/__init__.py
+  h_d07ff4ee1f3140 127,129
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 22,34,68
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 7,164-173,208
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 183,187
+tests/unit_tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 59,62,84,101,117,121
+tests/unit_tests/models/test_registry.py
+  h_d07ff4ee1f3140 51-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "45fac99403538d7823a522de833771e601d5f284",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 16,18,361-370,377,405
+src/torchturbo/adapters/msswift/__init__.py
+  h_d07ff4ee1f3140 31,36-37,41-43,58
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 70,139,212-213
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 71-81
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 204-205,235-242
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 190,192
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "fb8cd3d007195f497ff20b0114013d51aa7160e4",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
