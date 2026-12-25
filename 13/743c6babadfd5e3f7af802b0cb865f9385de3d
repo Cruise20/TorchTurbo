@@ -1,0 +1,18 @@
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 216
+src/torchturbo/ops/ops.py
+  h_d07ff4ee1f3140 5,10,22,33,39,43,47-48
+tests/unit_tests/ops/test_plugins.py
+  h_d07ff4ee1f3140 214,218-220,222-225,245,247,249-250,428-432,435,437-439,445,447,450
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "13743c6babadfd5e3f7af802b0cb865f9385de3d",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
