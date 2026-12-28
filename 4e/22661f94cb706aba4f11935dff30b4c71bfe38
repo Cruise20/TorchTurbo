@@ -1,0 +1,20 @@
+docs/runs/ling3_3_flash/README.md
+  h_d07ff4ee1f3140 20-42
+scripts/runs/ling3_3_flash/sft.sh
+  h_d07ff4ee1f3140 13
+scripts/runs/ling3_3_flash/sft_128k.sh
+  h_d07ff4ee1f3140 1-10
+scripts/runs/ling3_3_flash/sft_128k.yaml
+  h_d07ff4ee1f3140 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4e22661f94cb706aba4f11935dff30b4c71bfe38",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
