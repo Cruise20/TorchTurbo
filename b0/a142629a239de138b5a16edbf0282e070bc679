@@ -1,0 +1,74 @@
+scripts/runs/run_lf.py
+  h_d07ff4ee1f3140 53,58
+scripts/runs/run_swift.py
+  h_d07ff4ee1f3140 31,42
+src/torchturbo/__init__.py
+  h_d07ff4ee1f3140 7,9-12,18,20,46,55,122,136-138,141-152,154-155,187
+src/torchturbo/adapters/llamafactory_v0/__init__.py
+  h_d07ff4ee1f3140 3-5,11,15,44,96,116-117,119,121-122,124-126,128-130
+src/torchturbo/adapters/msswift/args.py
+  h_d07ff4ee1f3140 5-7,29
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 20-21,59,64,67-69,71-73
+src/torchturbo/adapters/msswift/pipeline.py
+  h_d07ff4ee1f3140 61
+src/torchturbo/adapters/msswift/plugins.py
+  h_d07ff4ee1f3140 29
+src/torchturbo/adapters/msswift/utils.py
+  h_d07ff4ee1f3140 5-6,39-40
+src/torchturbo/adapters/templates.py
+  h_d07ff4ee1f3140 1-30
+src/torchturbo/engine/args.py
+  h_d07ff4ee1f3140 5-7,11
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 315,318-322
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 18,62-64,87,98,106,116,140,146,149,174-179
+src/torchturbo/models/__init__.py
+  h_d07ff4ee1f3140 6,8,23
+src/torchturbo/models/plugins.py
+  h_d07ff4ee1f3140 1-95
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 1,7,11,14,16-17,20,24-25,29-37,46-47,50-51,54-71,74-75,80-81,85,89-125,128-129,131-134,136,138-139,142-144,146,148,154-156,159-161,164,166-167,170,172,186,193
+tests/unit_tests/adapters/llamafactory_v0/test_patches.py
+  h_d07ff4ee1f3140 44,76-84,86-88,90-92,98,101,103-104,849-850
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 183,189
+tests/unit_tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 55-74,205
+tests/unit_tests/conftest.py
+  h_d07ff4ee1f3140 1-25
+tests/unit_tests/engine/test_core.py
+  h_d07ff4ee1f3140 236,267-271
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 13-14,18,67-68,72,75,83,87,91,99-101,108-111,113-115,120,124,150-154,156-158,187
+tests/unit_tests/fixtures/model_plugin/example_vlm/__init__.py
+  h_d07ff4ee1f3140 1
+tests/unit_tests/fixtures/model_plugin/example_vlm/lf_template.py
+  h_d07ff4ee1f3140 1-8
+tests/unit_tests/fixtures/model_plugin/example_vlm/model.py
+  h_d07ff4ee1f3140 1-23
+tests/unit_tests/fixtures/model_plugin/example_vlm/swift_template.py
+  h_d07ff4ee1f3140 1-5
+tests/unit_tests/fixtures/model_plugin/plugin.py
+  h_d07ff4ee1f3140 1-18
+tests/unit_tests/integration/test_integration.py
+  h_d07ff4ee1f3140 44-46,86,93,95,97,100,105,109-125
+tests/unit_tests/integration/test_model_plugins.py
+  h_d07ff4ee1f3140 1-12,15-33,35-91
+tests/unit_tests/models/test_registry.py
+  h_d07ff4ee1f3140 5-6,12-13,16-17,21,54,72-100,102-108,111,113,116-117,119,121-175,177-182,184-185,188
+tests/unit_tests/test_plugins.py
+  h_d07ff4ee1f3140 17-20,39-40,43,45-46,160-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b0a142629a239de138b5a16edbf0282e070bc679",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+src/torchturbo/adapters/msswift/pipeline.py
+  h_d07ff4ee1f3140 50,59,61,79,92
+src/torchturbo/adapters/msswift/plugins.py
+  h_d07ff4ee1f3140 1,7,24-34,36,42-43,115,216
+src/torchturbo/engine/checkpoint/coordinator.py
+  h_d07ff4ee1f3140 15,42,44,118,123-139
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 188,211,213,218,345,350
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 3-4,14,27-28,36,51,54,169-171,186
+src/torchturbo/models/plugins.py
+  h_d07ff4ee1f3140 7,11,13-18,20,25-29
+src/torchturbo/ops/plugins.py
+  h_d07ff4ee1f3140 19,129-132,136,145-146,326
+tests/unit_tests/engine/backends/fsdp2/test_checkpoint_distributed.py
+  h_d07ff4ee1f3140 166,183
+tests/unit_tests/engine/backends/fsdp2/test_checkpoint_manager.py
+  h_d07ff4ee1f3140 14,62-63,67,85,881,883,892,918,926,936,944
+tests/unit_tests/engine/backends/fsdp2/test_lora_checkpoint.py
+  h_d07ff4ee1f3140 20,67
+tests/unit_tests/engine/backends/fsdp2/test_optimizer_memory.py
+  h_d07ff4ee1f3140 18,81
+tests/unit_tests/engine/test_core.py
+  h_d07ff4ee1f3140 33,1527,1548
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 12,14,54-55,166-167,169,171-173,175-177,179-180,182-184
+tests/unit_tests/models/test_registry.py
+  h_d07ff4ee1f3140 19,109,114-115,124,128,135,142,160,162,167,173,179,189,194,200,206,211,214,223,225
+tests/unit_tests/ops/test_plugins.py
+  h_d07ff4ee1f3140 21,222-223,225,407,414,575,611,618,625,643-645
+tests/unit_tests/ops/test_plugins_npu.py
+  h_d07ff4ee1f3140 11,32
+tests/unit_tests/test_plugins.py
+  h_d07ff4ee1f3140 199,209-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "cafff5105bed06cea1ad350b1d5fc02746b5b7cb",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+README.md
+  h_d07ff4ee1f3140 185-187,208-210,402
+scripts/runs/run_lf.py
+  h_d07ff4ee1f3140 55,58-60
+src/torchturbo/__init__.py
+  h_d07ff4ee1f3140 147-148,150-152,157-160,162-173,176-177,180-186
+src/torchturbo/adapters/llamafactory_v0/__init__.py
+  h_d07ff4ee1f3140 137-138,142,146-147
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 19,71-72
+src/torchturbo/models/bailing_hybrid/model.py
+  h_d07ff4ee1f3140 21
+src/torchturbo/models/deepseek_v4/model.py
+  h_d07ff4ee1f3140 67
+src/torchturbo/models/glm_moe_dsa/model.py
+  h_d07ff4ee1f3140 46
+src/torchturbo/models/kimi_k25/model.py
+  h_d07ff4ee1f3140 46
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 6,8,11,54,63-69,131,276
+src/torchturbo/registry/adapter.py
+  h_d07ff4ee1f3140 58-63
+tests/unit_tests/adapters/llamafactory_v0/test_patches.py
+  h_d07ff4ee1f3140 5-6,828-829,839,850,855-856,859-860,862-863,866-867
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 200,218-226,237-238,249-252
+tests/unit_tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 57,67-68,79
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 92-123
+tests/unit_tests/integration/test_integration.py
+  h_d07ff4ee1f3140 82-106,122
+tests/unit_tests/models/test_registry.py
+  h_d07ff4ee1f3140 39-41,44-46,110,116-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7eb63f15f06aa03c837bbcd4973471859fe6e5a5",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

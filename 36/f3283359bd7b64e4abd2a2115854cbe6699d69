@@ -1,0 +1,52 @@
+README.md
+  h_d07ff4ee1f3140 185,399
+src/torchturbo/adapters/llamafactory_v0/__init__.py
+  h_d07ff4ee1f3140 24,28,55-61,137,139,147,150,154-158
+src/torchturbo/adapters/msswift/model_registry.py
+  h_d07ff4ee1f3140 22,55,58-59,63-65,69-76
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 164,169-170,243,246
+src/torchturbo/models/bailing_hybrid/model.py
+  h_d07ff4ee1f3140 21-27
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  h_d07ff4ee1f3140 51-54
+src/torchturbo/models/deepseek_v4/model.py
+  h_d07ff4ee1f3140 67-70
+src/torchturbo/models/glm_moe_dsa/model.py
+  h_d07ff4ee1f3140 46-49
+src/torchturbo/models/kimi_k25/model.py
+  h_d07ff4ee1f3140 46-51
+src/torchturbo/models/qwen3_5/model.py
+  h_d07ff4ee1f3140 35
+src/torchturbo/models/qwen3_5_moe/model.py
+  h_d07ff4ee1f3140 36-39
+src/torchturbo/models/qwen4_exp/model.py
+  h_d07ff4ee1f3140 132
+src/torchturbo/models/qwen4_moe/model.py
+  h_d07ff4ee1f3140 37
+src/torchturbo/models/registry.py
+  h_d07ff4ee1f3140 1,6,11,22,40-49,52,54,60-61,72-75,80,87,101,103-104,110-111,113-117,119-120,123-138,149,152-167,172-178,181-184,186-193,222,224,228,232,236-237,252-253,259,282,298-299,308
+tests/unit_tests/adapters/llamafactory_v0/test_patches.py
+  h_d07ff4ee1f3140 6,818-872
+tests/unit_tests/adapters/msswift/test_qwen38_template.py
+  h_d07ff4ee1f3140 198-199,204-205,220-221,226-227,267-269,275-277,285
+tests/unit_tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 55-107
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 7,10,19-21,43-53,63-64,73-74,80,82-89,104-116
+tests/unit_tests/models/test_registry.py
+  h_d07ff4ee1f3140 5-110,128-130
+tests/unit_tests/test_plugins.py
+  h_d07ff4ee1f3140 124-128,160-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "36f3283359bd7b64e4abd2a2115854cbe6699d69",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

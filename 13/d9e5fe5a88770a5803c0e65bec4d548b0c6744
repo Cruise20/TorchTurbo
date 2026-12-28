@@ -1,0 +1,22 @@
+README.md
+  h_d07ff4ee1f3140 185-188
+src/torchturbo/engine/plugins.py
+  h_d07ff4ee1f3140 14,51,61,68,103-104,125,128-129,157-168
+tests/unit_tests/engine/test_core.py
+  h_d07ff4ee1f3140 259-260,264
+tests/unit_tests/engine/test_plugin_manager.py
+  h_d07ff4ee1f3140 81-110
+tests/unit_tests/test_plugins.py
+  h_d07ff4ee1f3140 215-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "13d9e5fe5a88770a5803c0e65bec4d548b0c6744",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

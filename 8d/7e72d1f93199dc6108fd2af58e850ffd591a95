@@ -1,0 +1,16 @@
+src/torchturbo/adapters/llamafactory_v0/__init__.py
+  h_d07ff4ee1f3140 125,130-140
+tests/adapters/llamafactory_v0/test_patches.py
+  h_d07ff4ee1f3140 6,823,845-846,849-875,878-903
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8d7e72d1f93199dc6108fd2af58e850ffd591a95",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
