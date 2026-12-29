@@ -1,0 +1,16 @@
+src/torchturbo/engine/backends/fsdp2/optimizers/adamw.py
+  h_d07ff4ee1f3140 68-71,92,266-282,290,305-306
+tests/unit_tests/engine/backends/fsdp2/test_cpu_offload_optimizer.py
+  h_d07ff4ee1f3140 223-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b11e9dd4fa1cc1b5b81efe9456e5f4ef779360f1",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}

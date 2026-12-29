@@ -1,0 +1,88 @@
+docs/runs/ling3_3_flash/README.md
+  h_d07ff4ee1f3140 1-19
+scripts/dequant/bailing.py
+  h_d07ff4ee1f3140 12-15,116-119
+scripts/dequant/converter.py
+  h_d07ff4ee1f3140 16-19
+scripts/dequant/deepseekv4.py
+  h_d07ff4ee1f3140 12-15,159-162
+scripts/dequant/deepseekv4_1.py
+  h_d07ff4ee1f3140 12-15,201-204
+scripts/dequant/kimik26.py
+  h_d07ff4ee1f3140 13-16,222-225
+scripts/runs/ling3_3_flash/sft.sh
+  h_d07ff4ee1f3140 1-30
+scripts/runs/ling3_3_flash/sft.yaml
+  h_d07ff4ee1f3140 1-19
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  h_d07ff4ee1f3140 420-422
+src/torchturbo/engine/core.py
+  h_d07ff4ee1f3140 361
+src/torchturbo/engine/peft/__init__.py
+  h_d07ff4ee1f3140 217-221,230,233-235
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  h_d07ff4ee1f3140 45-48,62-75
+src/torchturbo/models/base.py
+  h_d07ff4ee1f3140 31-41
+src/torchturbo/models/ling3_3_flash/__init__.py
+  h_d07ff4ee1f3140 1
+src/torchturbo/models/ling3_3_flash/configuration_ling3_3_flash.py
+  h_d07ff4ee1f3140 1-311,313-362
+src/torchturbo/models/ling3_3_flash/csa.py
+  h_d07ff4ee1f3140 1-2170
+src/torchturbo/models/ling3_3_flash/mfu.py
+  h_d07ff4ee1f3140 1-20
+src/torchturbo/models/ling3_3_flash/model.py
+  h_d07ff4ee1f3140 1-163,165-170,171-337
+src/torchturbo/models/ling3_3_flash/swift_template.py
+  h_d07ff4ee1f3140 1-9
+src/torchturbo/models/ling3_3_flash/weight_converter.py
+  h_d07ff4ee1f3140 1-91
+src/torchturbo/models/weight_converter.py
+  h_d07ff4ee1f3140 267-270
+src/torchturbo/ops/dispatcher.py
+  h_d07ff4ee1f3140 588-599
+src/torchturbo/ops/providers/native/csa.py
+  h_d07ff4ee1f3140 1-341
+src/torchturbo/ops/providers/npu/_csa_kl_gather.py
+  h_d07ff4ee1f3140 1-38
+src/torchturbo/ops/providers/npu/_csa_kl_target.py
+  h_d07ff4ee1f3140 1-248
+src/torchturbo/ops/providers/npu/csa.py
+  h_d07ff4ee1f3140 1-512
+tests/unit_tests/models/ling3_3_flash/__init__.py
+  h_d07ff4ee1f3140 1
+tests/unit_tests/models/ling3_3_flash/csa_reference.py
+  h_d07ff4ee1f3140 1-115
+tests/unit_tests/models/ling3_3_flash/fixtures.py
+  h_d07ff4ee1f3140 1-118
+tests/unit_tests/models/ling3_3_flash/test_csa_distributed.py
+  h_d07ff4ee1f3140 1-258
+tests/unit_tests/models/ling3_3_flash/test_csa_indexer_training.py
+  h_d07ff4ee1f3140 1-297
+tests/unit_tests/models/ling3_3_flash/test_csa_peft.py
+  h_d07ff4ee1f3140 1-145
+tests/unit_tests/models/ling3_3_flash/test_csa_sp.py
+  h_d07ff4ee1f3140 1-160
+tests/unit_tests/models/ling3_3_flash/test_resolution.py
+  h_d07ff4ee1f3140 1-25
+tests/unit_tests/models/ling3_3_flash/test_sparse_ops.py
+  h_d07ff4ee1f3140 1-174
+tests/unit_tests/models/ling3_3_flash/test_tiny_model.py
+  h_d07ff4ee1f3140 1-131
+tests/unit_tests/models/ling3_3_flash/test_weight_converter.py
+  h_d07ff4ee1f3140 1-49
+tests/unit_tests/scripts/test_dequant.py
+  h_d07ff4ee1f3140 625-654
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7472e15ba3e1d9d9503377fd98a3f880a70bb7e8",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
