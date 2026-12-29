@@ -1,0 +1,36 @@
+docs/runs/ling3_3_flash/README.md
+  h_d07ff4ee1f3140 5-8,25-33,58-59
+src/torchturbo/ops/_csa.py
+  h_d07ff4ee1f3140 1-32
+src/torchturbo/ops/dispatcher.py
+  h_d07ff4ee1f3140 16,642-654,656
+src/torchturbo/ops/providers/native/csa.py
+  h_d07ff4ee1f3140 14,24
+src/torchturbo/ops/providers/native/gbsa.py
+  h_d07ff4ee1f3140 31-54
+src/torchturbo/ops/providers/npu/csa.py
+  h_d07ff4ee1f3140 11,14,21,56-58,60,65-71,75,82,87,89,91,93-94,96-108,113-117,120,140,142,155-156,164-168,202-204,211-212,217,219-221,254-255
+src/torchturbo/ops/providers/npu/gbsa.py
+  h_d07ff4ee1f3140 165,172,180-185,194
+tests/unit_tests/models/ling3_3_flash/test_csa_distributed.py
+  h_d07ff4ee1f3140 69,92
+tests/unit_tests/models/ling3_3_flash/test_csa_indexer_training.py
+  h_d07ff4ee1f3140 12,120-123,234-237,249-251
+tests/unit_tests/models/ling3_3_flash/test_csa_npu.py
+  h_d07ff4ee1f3140 10,54-66,69,71-73,75,78,96,98-99,104-106,108,116,118,120-123,132-133,138-139
+tests/unit_tests/models/ling3_3_flash/test_gbsa.py
+  h_d07ff4ee1f3140 9-12,34-38,43-72,74,77,111-113,124-125,147-151
+tests/unit_tests/models/ling3_3_flash/test_sparse_ops.py
+  h_d07ff4ee1f3140 6,27-28,30,33,35,54-55,57,60-61,74,79,82-88,128-129,135-145,151-166,185,187-190,195,215-216,233,235,244-246,258-260,262,264-265,284-286,293-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "331f35ecd696294e28599d4a355f4e44c18656fd",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
