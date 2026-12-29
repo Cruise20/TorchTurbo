@@ -1,0 +1,16 @@
+src/torchturbo/models/ling3_3_flash/csa.py
+  h_d07ff4ee1f3140 264,266
+tests/unit_tests/models/ling3_3_flash/test_csa_sp.py
+  h_d07ff4ee1f3140 6,67-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fdb1eb1f74cd170a9c5b67d3c171fe97e1ed6481",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
