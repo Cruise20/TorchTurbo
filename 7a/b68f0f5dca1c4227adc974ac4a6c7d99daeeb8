@@ -1,0 +1,16 @@
+src/torchturbo/models/ling3_3_flash/swift_template.py
+  h_d07ff4ee1f3140 3-4,7,11-13
+tests/unit_tests/adapters/msswift/test_registry.py
+  h_d07ff4ee1f3140 133,137,182-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7ab68f0f5dca1c4227adc974ac4a6c7d99daeeb8",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
