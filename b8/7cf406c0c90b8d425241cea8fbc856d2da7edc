@@ -1,0 +1,14 @@
+docs/runs/ling3_3_flash/README.md
+  h_d07ff4ee1f3140 9,12-34,52,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b87cf406c0c90b8d425241cea8fbc856d2da7edc",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
