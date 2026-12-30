@@ -1,0 +1,20 @@
+src/torchturbo/models/ling3_3_flash/csa.py
+  h_d07ff4ee1f3140 27,31,39,186,224
+src/torchturbo/models/ling3_3_flash/model.py
+  h_d07ff4ee1f3140 7,9,25,58-106
+src/torchturbo/models/ling3_3_flash/modeling_bailing_moe_v3_3.py
+  h_d07ff4ee1f3140 1067
+tests/unit_tests/models/ling3_3_flash/test_tiny_model.py
+  h_d07ff4ee1f3140 101-163,203-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7ce457900799e92ef8180ad0920ccbdbe5de7718",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
