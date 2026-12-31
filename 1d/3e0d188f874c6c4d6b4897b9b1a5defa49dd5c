@@ -1,0 +1,20 @@
+src/torchturbo/models/ling3_3_flash/configuration_ling3_3_flash.py
+  h_d07ff4ee1f3140 190,331,333-334
+src/torchturbo/models/ling3_3_flash/csa.py
+  h_d07ff4ee1f3140 145,263-264
+tests/unit_tests/models/ling3_3_flash/test_csa_sp.py
+  h_d07ff4ee1f3140 135-136,144,146,151-158
+tests/unit_tests/models/ling3_3_flash/test_resolution.py
+  h_d07ff4ee1f3140 1-2,53-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1d3e0d188f874c6c4d6b4897b9b1a5defa49dd5c",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
