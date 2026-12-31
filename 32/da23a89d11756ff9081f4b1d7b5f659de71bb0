@@ -1,0 +1,24 @@
+src/torchturbo/ops/_csa.py
+  h_d07ff4ee1f3140 1,3,7,35-100
+src/torchturbo/ops/dispatcher.py
+  h_d07ff4ee1f3140 7,17,644-648
+src/torchturbo/ops/providers/native/csa.py
+  h_d07ff4ee1f3140 14,156-158
+src/torchturbo/ops/providers/npu/csa.py
+  h_d07ff4ee1f3140 12,214,223,272,274
+tests/unit_tests/models/ling3_3_flash/test_csa_npu.py
+  h_d07ff4ee1f3140 146
+tests/unit_tests/models/ling3_3_flash/test_sparse_ops.py
+  h_d07ff4ee1f3140 336,347,410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "32da23a89d11756ff9081f4b1d7b5f659de71bb0",
+  "prompts": {},
+  "humans": {
+    "h_d07ff4ee1f3140": {
+      "author": "石乾 <hexuejin.hxj@antgroup.com>"
+    }
+  }
+}
